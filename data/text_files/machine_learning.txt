@@ -1,0 +1,13 @@
+Machine Learning is a branch of artificial intelligence that enables computers to learn patterns from data without being explicitly programmed for every task. Instead of relying on fixed rules, machine learning models improve their performance by learning from examples.
+
+Machine learning is generally divided into supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labeled data to predict outputs, while unsupervised learning discovers hidden structures within unlabeled data. Reinforcement learning trains an agent to make decisions by maximizing rewards through interaction with an environment.
+
+The machine learning workflow begins with data collection, followed by data cleaning, feature engineering, model selection, training, evaluation, hyperparameter tuning, and deployment. Each stage contributes to building an accurate and reliable predictive model.
+
+Popular machine learning algorithms include Linear Regression, Logistic Regression, Decision Trees, Random Forests, Support Vector Machines, K-Nearest Neighbors, Naive Bayes, Gradient Boosting, and Neural Networks.
+
+Python has become the dominant language for machine learning because of libraries such as Scikit-learn, TensorFlow, PyTorch, Pandas, and NumPy. These libraries simplify data processing, model training, evaluation, and deployment.
+
+Machine learning is widely used in recommendation systems, fraud detection, healthcare, image recognition, speech recognition, natural language processing, autonomous vehicles, predictive maintenance, and financial forecasting.
+
+Modern AI systems often combine machine learning with Retrieval-Augmented Generation (RAG). In a RAG pipeline, documents are divided into chunks, converted into embeddings, stored in a vector database, and retrieved based on semantic similarity. The retrieved information is then provided to a large language model to generate accurate, context-aware responses.
